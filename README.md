@@ -1,0 +1,21 @@
+# IPB Mengajar — Website Profil Resmi
+
+Website profil organisasi kemahasiswaan **IPB Mengajar**, IPB University.
+Dibangun dengan teknologi modern untuk tampilan premium dan sponsor-ready.
+
+---
+
+## Tech Stack
+
+| Teknologi | Fungsi |
+|-----------|--------|
+| Vite | Build tool |
+| React + TypeScript | Framework utama |
+| Tailwind CSS | Styling |
+| shadcn/ui | Komponen UI |
+| React Router | Navigasi |
+
+---
+
+## Menjalankan Lokal
+```bash
